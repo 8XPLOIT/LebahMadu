@@ -2,7 +2,7 @@
   "login_enabled": true,
   "codes": [
     { "code": "n3m0",  "expired": "31/12/2026" },
-    { "code": "yon",   "expired": "30/11/2026" },
+    { "code": "yonkontol",   "expired": "15/12/2026" },
     { "code": "rojale",   "expired": "30/11/2026" },
     { "code": "hardi", "expired": "15/12/2026" },
     { "code": "gilang", "expired": "30/11/2026" },
